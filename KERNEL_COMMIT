@@ -1,0 +1,8 @@
+release: 7.4.0-Darkmoon
+commit:  388e9733058b860bcbf6799f783a505f49278cad
+branch:  17
+clang:   Android (17033917, based on r639965) clang version 24.0.1 (https://android.googlesource.com/toolchain/llvm-project 33d08a730a5118d7de26914a36f6eb56f5d957b8)
+rustc:   rustc 1.100.1 (20ddd0171 2026-11-25) (Fedora 1.100.1-1.fc45)
+afdo:    none
+kcflags: -mtune=cortex-a55
+pahole:  v1.32 (/usr/bin/pahole)
